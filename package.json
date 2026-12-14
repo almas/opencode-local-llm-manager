@@ -1,0 +1,40 @@
+{
+  "name": "opencode-local-llm-manager",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "GUI manager for Local LLM providers & models in OpenCode Desktop, with one-click Disable All Cloud Providers",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "local-llm",
+    "providers",
+    "models",
+    "gui"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "2.3.0",
+    "effect": "4.1.0"
+  },
+  "devDependencies": {
+    "solid-js": "^1.9.0",
+    "typescript": "^5.6.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0",
+    "vitest": "^3.2.7"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build"
+  }
+}
